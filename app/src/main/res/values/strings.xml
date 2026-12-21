@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WZM Offline</string>
+    <string name="cd_notifications">Announcements</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_app_logo">WZM Offline logo</string>
+    <string name="cd_author_avatar">Author avatar</string>
+    <string name="cd_quick_ball">Quick ball menu</string>
+    <string name="cd_hero_banner">Tactical match header banner</string>
+    <string name="cd_map_preview">Tactical map radar preview</string>
+</resources>
